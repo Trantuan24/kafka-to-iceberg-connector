@@ -1,5 +1,5 @@
 # Connector Service: Kafka Connect + Custom SMT + Fork Iceberg Connector
-FROM confluentinc/cp-kafka-connect-base:8.0.3
+FROM confluentinc/cp-kafka-connect-base:8.2.5
 
 # Copy Iceberg connector plugin (fork with snapshot metadata injection)
 COPY plugins/iceberg-kafka-connect /usr/share/java/iceberg-kafka-connect
