@@ -15,7 +15,7 @@ dependencies {
     compileOnly 'org.apache.kafka:connect-transforms:3.5.1'
     
     // JSON processing - ONLY dependency needed for SMT
-    implementation 'com.fasterxml.jackson.core:jackson-databind:2.15.2'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.21.7'
     
     // SLF4J for logging (provided by runtime)
     compileOnly 'org.slf4j:slf4j-api:1.7.36'
