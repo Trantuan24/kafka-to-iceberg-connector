@@ -6,6 +6,7 @@ Kafka Connect với Custom SMT + Fork Iceberg Connector. Đọc data từ Kafka 
 
 | Version | Docker Image | Thay đổi |
 |---------|-------------|---------|
+| `2.1.0` | `duytuan24/connector-service:2.1.0` | **Hardening CVE (21 CRIT / 388 HIGH → 0 CRIT / 20 HIGH)**: nâng base `cp-kafka-connect-base:8.2.5`, gỡ 26 JAR thừa (Tomcat Embed, Derby, Jetty 9.4, Netty codecs, Ant, JLine), nâng đồng bộ BouncyCastle `1.85`, Netty `4.1.137.Final`, Jackson `2.21.7`, Snappy `1.1.10.9`, HttpClient5 `5.6.1`, Guava `33.7.2-jre`, ZooKeeper `3.8.6`, nâng `custom-smt` Jackson `2.21.7` và vá Guava trong `cp-base-java` |
 | `1.2` | `duytuan24/connector-service:1.2` | Thêm **mode=append** cho SMT: ghi raw message (JSON/XML) vào 1 cột `record`, đích 3 cột |
 | `1.1` | `duytuan24/connector-service:1.1` | Chuẩn hóa Snapshot Summary theo Consumer Engine Standard (task.engine, consumer.*) |
 | `1.0` | `duytuan24/connector-service:1.0` | Phiên bản đầu tiên |
@@ -16,10 +17,10 @@ Kafka Connect với Custom SMT + Fork Iceberg Connector. Đọc data từ Kafka 
 
 ```bash
 # Build với version tag
-docker build -t duytuan24/connector-service:1.2 .
+docker build -t duytuan24/connector-service:2.1.0 .
 
 # Push lên Docker Hub
-docker push duytuan24/connector-service:1.2
+docker push duytuan24/connector-service:2.1.0
 ```
 
 ---
